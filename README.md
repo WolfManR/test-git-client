@@ -14,3 +14,4 @@ Markdown-файла и вставляет его между маркерами `
 
     python -m unittest test_toc.py -v
 - update v1.1: performance notes
+- note: v1.1.1 hotfix
